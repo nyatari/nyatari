@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>About me</title>
+</head>
+<body>
+
+    <div class="back" style="z-index: 0;">
+
+        <div class="apps">
+            <div id="about" ondblclick="openWin('aboutWin')">
+                <img src="img/about.png" alt="about">
+                About
+            </div>
+            <div id="links" ondblclick="openWin('linksWin')">
+                <img src="img/links.png" alt="links">
+                Links
+            </div>
+            <div id="work" ondblclick="openWin('workWin')">
+                <img src="img/work.png" alt="work">
+                Work
+            </div>
+            <div id="contact" ondblclick="openWin('contactWin')">
+                <img src="img/contact.png" alt="contact">
+                Contact
+            </div>
+        </div>
+
+        <div class="window" style="z-index: -1; top: 5%; left: 5%;">
+            <div class="head">
+                <img src="img/closeButt.png" alt="close" onclick="closeWindow(this)">
+                <img src="img/bigButt.png" alt="big" onclick="extendWindow(this)">
+            </div>
+            <section id="aboutWin">
+                <div class="scroller">
+                <div id="aboutFirstBox"><img src="img/pfp.JPG" alt="" width="40%">
+                    <div style="margin: 5%;">
+                        <div>
+                            <h3>Nyatari</h3>
+                            <br>
+                            <span>Based in Switzerland
+                                <br>
+                                I create things with ♡ and a lot of energy drinks.
+                                <br>
+                                Diagnosed AuDHD gremlin in the wild >:3
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    Hi, I am Nyatari, I am a developer, artist and I...
+                    <ul>
+                        <li>Program small projects</li>
+                        <li>Troubleshoot computer related problems</li>
+                        <li>Do frontend website templates as well as backend</li>
+                        <li>Love fixing electronic stuff</li>
+                    </ul>
+                    <h2>Education</h2>
+                    <div style="border-left: 5px solid black; padding-left: 5%;">
+                        <h3>Swiss federal maturity certificate</h3>
+                        <p>Focused on advanced mathematics, applied mathematics and physics as my main subjects. Computer science as complementary option.</p>
+                    </div>
+                    <h2>Other interest</h2>
+                    <div style="border-left: 5px solid black;">
+                        <ul>
+                            <li>Artistic drawing</li>
+                            <li>3D modeling</li>
+                            <li>Like retro and vintage stuff</li>
+                            <li>Cycles a lot</li>
+                            <li>Photography</li>
+                        </ul>
+                    </div>
+                    <h2>Languages</h2>
+                    <div style="border-left: 5px solid black;">
+                        <ul>
+                            <li>French, Native language</li>
+                            <li>German, fluent</li>
+                            <li>English, fluent as well</li>    
+                        </ul>
+                    </div>
+                    <h2>Languages I am studying</h2>
+                    <div style="border-left: 5px solid black;">
+                        <ul>
+                            <li>Russian, currently can only read the crylic alphabet</li>
+                            <li>Japanese, same as russian, can read Hiragana and Katakana</li>    
+                        </ul>
+                    </div>
+                </div>
+                </div>
+            </section>
+        </div>
+        <div class="window" style="z-index: -1; top: 10%; left: 10%;">
+            <div class="head">
+                <img src="img/closeButt.png" alt="close" onclick="closeWindow(this)">
+                <img src="img/bigButt.png" alt="big" onclick="extendWindow(this)">
+            </div>
+            <section id="linksWin">
+                <div class="scroller">
+                <h2>Under Construction</h2>
+                </div>
+            </section>
+        </div>
+
+        <div class="window" style="z-index: -1; top: 15%; left: 15%;">
+            <div class="head">
+                <img src="img/closeButt.png" alt="close" onclick="closeWindow(this)">
+                <img src="img/bigButt.png" alt="big" onclick="extendWindow(this)">
+            </div>
+            <section id="workWin">
+                <div class="scroller">
+                <div style="overflow: scroll;">
+                    <h1>Experience</h1>
+                    <div style="border-left: 5px solid black; padding-left: 5%;">
+                        <h3>Health Care Assistant</h3>
+                        <h5>Healtcare rehabilitation center</h5>
+                        <p>During six months I worked as a health care assistant in a rehabilitation center.
+                            <br>
+                            Took care of patient, especially eldery people and loved to hear their stories :3
+                        </p>
+                    </div>
+                    <div style="border-left: 5px solid black; padding-left: 5%;">
+                        <h3>IT support for school</h3>
+                        <h5>My High School</h5>
+                        <p>
+                            Was part of a small team our IT teacher assembled to help student and teacher naviguate their devices cuz ofc the school system thought it's a gud idea to use screens instead of paper (≧︿≦)
+                        </p>
+                    </div>
+                </div>
+                <div>
+                    <h1>Tools</h1>
+                    <div class="griderStuff">
+                        <button title="3D design program">Blender</button>
+                        <button title="C++ & Pyhton IDE">Visual Studio Code</button>
+                        <button title="Java & Php IDE">Eclipse IDE</button>
+                        <button title="Painting Program">Krita</button>
+                    </div>
+                    <h1>Environnement</h1>
+                    <div class="griderStuff">
+                        <ul>
+                            <li>Windows 10/11</li>
+                            <li>Linux (Arch shell only & gnome)</li>
+                            <li>Energy drinks</li>
+                        </ul>
+                    </div>
+                    <h1>Skills</h1>
+                    <div class="griderStuff">
+                        <h3>Programming languages</h3>
+                        <button title="6 years experience">Java</button>
+                        <button title="2 years experience">Python</button>
+                        <button title="7 years experience">C++</button>
+                    </div>
+                    <div class="griderStuff">
+                        <h3>Web Developement</h3>
+                        <button title="4 Years experience">Html</button>
+                        <button title="4 Years experience">CSS</button>
+                        <button title="3 years experience">Javascript</button>
+                        <button title="3 years experience">Php</button>
+                        <button title="3 years experience">mySQL</button>
+                    </div>
+                </div>
+                
+                <div class="griderStuff">
+                    <h1>Personal projects</h1>
+                    <div style="border-left: 5px solid black; padding-left: 5%;">
+                        <h3>This website!</h3>
+                        <p>This wasn't my first ever portfolio style website but actually the 5th version!</p>
+                        <p>Since I really like windows XP (my first ever operating system), I really like the nostalgia it gives me working with it as a theme for my portfolio.</p>
+                        <p>I will of course continue updating it as time passes and cite all the work and projects I have done</p>
+                        <h6>There is a lot so it takes time to write everything and gather back my sources(╥﹏╥)</h6>
+                    </div>
+                    <div style="border-left: 5px solid black; padding-left: 5%;">
+                        After some real difficult times and private matter, I am slowly cumin back at my sources and true passion. It takes time for me, mentally and physically to gather back projects and actually complete them
+                        <br>
+                        Be aware I will try my best to update my life through this page but it's not a definite garantee
+                    </div>
+                </div>
+            </div>
+            </section>
+        </div>
+        <div class="window" style="z-index: -1; top: 20%; left: 20%;">
+            <div class="head">
+                <img src="img/closeButt.png" alt="close" onclick="closeWindow(this)">
+                <img src="img/bigButt.png" alt="big" onclick="extendWindow(this)">
+            </div>
+            <section id="contactWin">
+                <div class="scroller">
+                    <h1>Way to contact me</h1>
+                    <p>The easiest way to contact me is through Discord!</p>
+                    <a href="https://discord.com/users/1250714151970672672"><img src="img/discord.png" alt="Discord" width="5%" style="image-rendering: pixelated;">atari-chan</a>
+                    <p>DM me, I will likely answer just tell me that you came through that page!</p>
+                    
+                </div>
+            </section>
+        </div>
+    </div>
+</body>
+<script src="js/main.js"></script>
+</html>
